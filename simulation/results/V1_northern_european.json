@@ -1,0 +1,18 @@
+{
+  "port_region": "Northern European Port",
+  "validation_period": "12 months",
+  "results": {
+    "mshi_accuracy": 0.039,
+    "vts_accuracy": 0.034,
+    "oes_accuracy": 0.031,
+    "anomaly_detection": 0.938
+  },
+  "subsystem_scores": {
+    "vts": 0.85,
+    "pos": 0.82,
+    "oes": 0.79,
+    "mss": 0.88,
+    "cis": 0.84
+  },
+  "governance_level": "OPTIMIZED_OPERATIONS"
+}

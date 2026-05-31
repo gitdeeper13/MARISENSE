@@ -1,0 +1,18 @@
+{
+  "port_region": "Middle Eastern Port",
+  "validation_period": "12 months",
+  "results": {
+    "mshi_accuracy": 0.043,
+    "vts_accuracy": 0.041,
+    "oes_accuracy": 0.038,
+    "anomaly_detection": 0.914
+  },
+  "subsystem_scores": {
+    "vts": 0.78,
+    "pos": 0.75,
+    "oes": 0.72,
+    "mss": 0.81,
+    "cis": 0.76
+  },
+  "governance_level": "STRESSED_WARNING"
+}

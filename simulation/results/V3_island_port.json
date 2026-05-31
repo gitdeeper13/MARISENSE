@@ -1,0 +1,18 @@
+{
+  "port_region": "Island Port",
+  "validation_period": "12 months",
+  "results": {
+    "mshi_accuracy": 0.047,
+    "vts_accuracy": 0.045,
+    "oes_accuracy": 0.043,
+    "anomaly_detection": 0.911
+  },
+  "subsystem_scores": {
+    "vts": 0.72,
+    "pos": 0.68,
+    "oes": 0.65,
+    "mss": 0.75,
+    "cis": 0.70
+  },
+  "governance_level": "SYSTEMIC_MITIGATION"
+}

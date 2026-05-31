@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use MARISENSE in your research, please cite it using these metadata."
+title: "MARISENSE: Maritime Systems Intelligence Framework — Independent Subsystem Modeling with AI-Assisted Aggregation for Maritime System Health Index"
+version: 1.0.0
+doi: 10.5281/zenodo.20475603
+date-released: 2026-05-31
+authors:
+  - family-names: Baladi
+    given-names: Samir
+    email: gitdeeper@gmail.com
+    orcid: https://orcid.org/0009-0003-8903-0029
+repository-code: https://github.com/gitdeeper13/MARISENSE
+url: https://marisense.netlify.app
+abstract: "MARISENSE is a Maritime Systems Intelligence framework for modeling five independent maritime subsystems — Vessel Traffic System (VTS), Port Operations System (POS), Ocean Environmental System (OES), Maritime Safety System (MSS), and Coastal Infrastructure System (CIS) — with AI serving strictly as an enhancement and optimization layer for the Maritime System Health Index (MSHI)."
+license: MIT
+keywords:
+  - maritime-systems
+  - vessel-traffic
+  - port-operations
+  - ocean-environment
+  - maritime-safety
+  - coastal-infrastructure
+  - maritime-health-index
+  - ais
+type: software

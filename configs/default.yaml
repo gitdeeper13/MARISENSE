@@ -1,0 +1,37 @@
+# MARISENSE Default Configuration
+
+subsystems:
+  vts:
+    capacity: 100
+    ai_correction_max: 0.05
+  
+  pos:
+    target_throughput: 1000
+    max_wait_time: 48
+  
+  oes:
+    wave_height_limit: 3.0
+    current_speed_limit: 2.0
+    wind_speed_limit: 25.0
+  
+  mss:
+    critical_risk: 0.70
+    acceptable_risk: 0.40
+  
+  cis:
+    critical_rating: 4.0
+    optimal_rating: 1.0
+
+ai_enhancement:
+  enabled: true
+  learning_rate: 0.01
+  forecast_horizon_hours: 48
+  anomaly_threshold: 2.0
+
+governance:
+  optimized_threshold: 0.85
+  stressed_threshold: 0.70
+  mitigation_threshold: 0.55
+
+logging:
+  level: INFO

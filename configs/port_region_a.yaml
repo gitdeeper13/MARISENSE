@@ -1,0 +1,28 @@
+# Northern European Port Configuration
+
+port:
+  name: "Port Region A - Northern European"
+  type: "container"
+
+subsystems:
+  vts:
+    capacity: 120
+    congestion_threshold: 0.80
+  
+  pos:
+    target_throughput: 1500
+    max_wait_time: 36
+  
+  oes:
+    wave_height_limit: 2.5
+    current_speed_limit: 1.8
+  
+  mss:
+    critical_risk: 0.65
+  
+  cis:
+    critical_rating: 4.0
+
+ai_enhancement:
+  enabled: true
+  learning_rate: 0.015
