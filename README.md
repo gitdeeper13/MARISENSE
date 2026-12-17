@@ -540,7 +540,8 @@ Subsystem-level governance bounds:
 | 📝 **OSF Preregistration** | [doi.org/10.17605/OSF.IO/72A6U](https://doi.org/10.17605/OSF.IO/72A6U) | Pre-registered study protocol |
 [![Figshare](https://img.shields.io/badge/Figshare-10.6084%2Fm9.figshare.32525466-blue?logo=figshare&logoColor=white)](https://doi.org/10.6084/m9.figshare.32525466)
 [![Figshare](https://img.shields.io/badge/Figshare-10.6084%2Fm9.figshare.32525466-blue?logo=figshare&logoColor=white)](https://doi.org/10.6084/m9.figshare.32525466)
-| 🌐 **Website** | [marisense.netlify.app](https://marisense.netlify.app) | Live documentation & dashboard |
+| 🌐 **Website (primary)** | [gitdeeper13.github.io/MARISENSE](https://gitdeeper13.github.io/MARISENSE/) | GitHub Pages (primary) |
+| 🌐 **Website (backup)** | [marisense.netlify.app](https://marisense.netlify.app/) | Netlify (backup) |
 | 🧑‍🔬 **ORCID** | [orcid.org/0009-0003-8903-0029](https://orcid.org/0009-0003-8903-0029) | Researcher identity |
 | 🗄️ **Internet Archive** | [archive.org/details/osf-registrations-marisense](https://archive.org/details/osf-registrations-marisense) | Permanent archival copy |
 
@@ -548,10 +549,14 @@ Subsystem-level governance bounds:
 
 | Page | URL |
 |---|---|
-| Homepage | [marisense.netlify.app](https://marisense.netlify.app) |
-| Dashboard | [marisense.netlify.app/dashboard](https://marisense.netlify.app/dashboard) |
-| Results | [marisense.netlify.app/results](https://marisense.netlify.app/results) |
-| Documentation | [marisense.netlify.app/documentation](https://marisense.netlify.app/documentation) |
+| Homepage (primary) | [gitdeeper13.github.io/MARISENSE](https://gitdeeper13.github.io/MARISENSE/) |
+| Homepage (backup) | [marisense.netlify.app](https://marisense.netlify.app/) |
+| Dashboard (primary) | [gitdeeper13.github.io/MARISENSE/dashboard](https://gitdeeper13.github.io/MARISENSE/dashboard) |
+| Dashboard (backup) | [marisense.netlify.app/dashboard](https://marisense.netlify.app/dashboard) |
+| Results (primary) | [gitdeeper13.github.io/MARISENSE/results](https://gitdeeper13.github.io/MARISENSE/results) |
+| Results (backup) | [marisense.netlify.app/results](https://marisense.netlify.app/results) |
+| Documentation (primary) | [gitdeeper13.github.io/MARISENSE/documentation](https://gitdeeper13.github.io/MARISENSE/documentation) |
+| Documentation (backup) | [marisense.netlify.app/documentation](https://marisense.netlify.app/documentation) |
 
 ---
 
